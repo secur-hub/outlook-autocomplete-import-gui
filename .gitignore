@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+*.sqlite3
+
+# Build
+build/
+dist/
+*.spec
+
+# Env
+.venv/
+env/
+venv/
+
+# System
+.DS_Store
+Thumbs.db
+
